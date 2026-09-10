@@ -182,9 +182,9 @@
     },
     wsus: {
       images: [
-        { src: '/images/wsus.png',  title: 'Console WSUS',       desc: 'Mises à jour approuvées et groupes cibles.' },
-        { src: '/images/wsus-approval.png', title: 'Approbation patchs', desc: 'Flux de validation pour patchs critiques.' },
-        { src: '/images/wsus-clients.png',  title: 'Clients patchés',    desc: 'Statistiques de déploiement et conformité.' }
+        { src: '/images/wsus-console.png',  title: 'Console WSUS',       desc: 'Mises à jour approuvées et groupes cibles.' },
+        { src: '/images/wsus-approuved.png', title: 'Approbation patchs', desc: 'Flux de validation pour patchs critiques.' },
+        { src: '/images/wsus-statistics.png',  title: 'Clients patchés',    desc: 'Statistiques de déploiement et conformité.' }
       ]
     },
     smb: {
@@ -203,9 +203,9 @@
     },
     ids: {
       images: [
-        { src: '/images/ids-rules.png',     title: 'Règles Snort',  desc: 'Règles personnalisées pour détection réseau.' },
-        { src: '/images/ids-alerts.png',    title: 'Alertes IDS',   desc: 'Journaux d\'événements et intrusions.' },
-        { src: '/images/ids-dashboard.png', title: 'Dashboard IDS', desc: 'Tendances de détection et état réseau.' }
+        { src: '/images/ids-alerte.png',     title: 'Alertes IDS',  desc: 'Règles personnalisées pour détection réseau.' },
+        { src: '/images/ips-alerte.png',    title: 'Alertes IPS',   desc: 'Journaux d\'événements et intrusions.' },
+        { src: '/images/dashboard-suricata.png', title: 'Dashboard Suricata', desc: 'Tendances de détection et état réseau.' }
       ]
     },
     'attack-defense': {

@@ -39,12 +39,12 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Rodrigue Balogou', url: 'https://github.com/Rodrigue-BALOGOU' }],
   creator: 'Rodrigue Balogou',
-  metadataBase: new URL('https://rodrigue-balogou.github.io'),
+  metadataBase: new URL('https://portfolio-rodrigue-balogou.vercel.app'),
   openGraph: {
     type: 'website',
     locale: 'en_US',
     alternateLocale: ['fr_FR'],
-    url: 'https://rodrigue-balogou.github.io',
+    url: 'https://portfolio-rodrigue-balogou.vercel.app',
     title: 'Rodrigue Balogou | Systems & Cybersecurity Administrator Portfolio',
     description:
       'Enterprise Home Lab, hospital IT support experience, hardened Active Directory & pfSense architecture. Ready to join a SecOps or SOC team.',
@@ -88,7 +88,7 @@ export default function RootLayout({
               '@type': 'Person',
               name: 'Rodrigue Balogou',
               jobTitle: 'Systems & Cybersecurity Administrator',
-              url: 'https://rodrigue-balogou.github.io',
+              url: 'https://portfolio-rodrigue-balogou.vercel.app',
               sameAs: [
                 'https://linkedin.com/in/rodrigue-balogou-73329a349',
                 'https://github.com/Rodrigue-BALOGOU',

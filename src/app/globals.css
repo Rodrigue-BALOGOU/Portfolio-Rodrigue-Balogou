@@ -397,3 +397,8 @@ body {
     scroll-behavior: auto;
   }
 }
+
+/* Hide Next.js dev indicator / insight floating pill in development */
+nextjs-portal {
+  display: none !important;
+}

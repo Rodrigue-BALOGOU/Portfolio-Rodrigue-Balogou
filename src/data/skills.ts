@@ -199,4 +199,34 @@ export const skills: SkillCategory[] = [
       },
     ],
   },
+  {
+    id: "programming-languages",
+      icon: "terminal",
+      status: "active",
+      title: {
+        en: "Programming Languages",
+        fr: "Langages de Programmation",
+      },
+      description: {
+        en: "Scripting and development languages used in automation and security tooling.",
+        fr: "Langages de script et de développement utilisés pour l'automatisation et la sécurité.",
+      },
+      items: [
+        {
+          label: "Python",
+          context: "field",
+          proof: { en: "Automation, Scripts, APIs", fr: "Automatisation, Scripts, APIs" },
+        },
+        {
+          label: "PowerShell",
+          context: "lab",
+          proof: { en: "AD Provisioning, Sysadmin", fr: "Provisionnement AD, Sysadmin" },
+        },
+        {
+          label: "Bash",
+          context: "lab",
+          proof: { en: "Linux tooling, CLI utilities", fr: "Outils Linux, utilitaires CLI" },
+        },
+      ],
+    },
 ];

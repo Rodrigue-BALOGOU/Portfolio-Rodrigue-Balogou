@@ -375,6 +375,10 @@ export default function CvView() {
                   <ul className="text-[10px] text-slate-700 space-y-0.5">
                     <li className="flex items-start gap-1">
                       <span className="text-emerald-600 font-bold shrink-0">✓</span>
+                      <span><strong>Cisco Networking Academy :</strong> Networking Basics</span>
+                    </li>
+                    <li className="flex items-start gap-1">
+                      <span className="text-emerald-600 font-bold shrink-0">✓</span>
                       <span><strong>Cisco Networking Academy :</strong> Introduction to Cybersecurity</span>
                     </li>
                     <li className="flex items-start gap-1">
@@ -434,6 +438,25 @@ export default function CvView() {
                   <span className="text-slate-500">{lang === 'fr' ? 'Technique (B1)' : 'Technical (B1)'}</span>
                 </div>
               </div>
+            </section>
+
+            {/* CENTRES D'INTÉRÊT / PASSIONS */}
+            <section>
+              <h2 className="text-[11px] font-mono font-bold tracking-widest text-indigo-700 uppercase flex items-center gap-1.5 border-b border-indigo-100 pb-1 mb-1.5">
+                <span>07</span>
+                <span>{lang === 'fr' ? 'Centres d’intérêt' : 'Interests'}</span>
+              </h2>
+
+              <ul className="text-[10px] text-slate-700 space-y-0.5">
+                <li className="flex items-start gap-1">
+                  <span className="text-indigo-500 font-bold shrink-0">•</span>
+                  <span>{lang === 'fr' ? 'Conduite automobile' : 'Driving'}</span>
+                </li>
+                <li className="flex items-start gap-1">
+                  <span className="text-indigo-500 font-bold shrink-0">•</span>
+                  <span>{lang === 'fr' ? 'Veille cybersécurité & Labs' : 'Cybersecurity Watch & Labs'}</span>
+                </li>
+              </ul>
             </section>
 
           </aside>

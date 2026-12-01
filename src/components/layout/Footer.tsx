@@ -140,8 +140,8 @@ export default function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-white/40">
           <div>
             {t({
-              en: 'Engineered with Next.js & Tailwind · CyberSec Lab Production',
-              fr: 'Conçu avec Next.js & Tailwind · Production CyberSec Lab',
+              en: 'Engineered by Rodrigue Balogou',
+              fr: 'Conçu par Rodrigue Balogou',
             })}
           </div>
           <div>© 2026 Rodrigue Balogou. All rights reserved.</div>

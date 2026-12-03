@@ -16,7 +16,6 @@ export default function Navbar() {
     { href: '#apropos', label: { en: 'About', fr: 'À propos' } },
     { href: '#projets', label: { en: 'Projects', fr: 'Projets' } },
     { href: '#competences', label: { en: 'Skills', fr: 'Compétences' } },
-    { href: '#lab-architecture', label: { en: 'Lab Architecture', fr: 'Architecture Lab' } },
     { href: '#activite', label: { en: 'Experience', fr: 'Parcours' } },
     { href: '#contact', label: { en: 'Contact', fr: 'Contact' } },
   ];
@@ -25,7 +24,7 @@ export default function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 40);
 
-      const sections = ['accueil', 'apropos', 'projets', 'competences', 'lab-architecture', 'activite', 'contact'];
+      const sections = ['accueil', 'apropos', 'projets', 'competences', 'activite', 'contact'];
       for (const sectionId of sections) {
         const el = document.getElementById(sectionId);
         if (el) {
@@ -54,24 +53,24 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-colors duration-300 py-3.5 lg:py-4 ${
         scrolled
-          ? 'bg-[#050510]/85 backdrop-blur-md border-b border-white/[0.08] shadow-lg shadow-black/20 py-3'
-          : 'bg-transparent py-5'
+          ? 'bg-[#050510]/90 backdrop-blur-md border-b border-white/[0.08] shadow-lg shadow-black/20'
+          : 'bg-[#050510]/85 backdrop-blur-md border-b border-white/[0.06] lg:bg-transparent lg:backdrop-blur-none lg:border-b-0'
       }`}
       role="navigation"
       aria-label="Main Navigation"
     >
-      <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-2">
         {/* Brand */}
         <a
           href="#accueil"
           onClick={(e) => handleScrollTo(e, '#accueil')}
-          className="group flex items-center gap-2.5 font-mono text-sm font-bold tracking-tight text-white"
+          className="group flex items-center gap-2 sm:gap-2.5 font-mono text-sm font-bold tracking-tight text-white whitespace-nowrap shrink-0"
         >
-          <div className="w-2.5 h-2.5 rounded-full bg-violet-500 shadow-[0_0_10px_#8b5cf6] group-hover:scale-125 transition-transform" />
+          <div className="w-2.5 h-2.5 rounded-full bg-violet-500 shadow-[0_0_10px_#8b5cf6] group-hover:scale-125 transition-transform shrink-0" />
           <span className="group-hover:text-violet-400 transition-colors">Rodrigue Balogou</span>
-          <span className="text-xs px-2 py-0.5 rounded-full bg-violet-500/10 border border-violet-500/30 text-violet-300 font-normal">
+          <span className="hidden sm:inline-flex text-xs px-2 py-0.5 rounded-full bg-violet-500/10 border border-violet-500/30 text-violet-300 font-normal">
             SOC / SecOps
           </span>
         </a>
@@ -109,7 +108,7 @@ export default function Navbar() {
         </ul>
 
         {/* Actions (Lang, Theme, Mobile toggle) */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
           <LangToggle locale={locale} onToggle={() => setLocale(locale === 'en' ? 'fr' : 'en')} />
           <ThemeToggle />
 

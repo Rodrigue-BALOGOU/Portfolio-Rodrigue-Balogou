@@ -108,7 +108,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-screen bg-background text-foreground font-sans antialiased overflow-x-hidden transition-colors duration-300">
+      <body className="min-h-screen bg-background text-foreground font-sans antialiased overflow-x-clip transition-colors duration-300">
         <Providers>{children}</Providers>
       </body>
     </html>

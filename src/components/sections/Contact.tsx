@@ -24,9 +24,9 @@ export default function Contact() {
     e.preventDefault();
     setStatus('sending');
 
-    const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
-    const templateId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
-    const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY;
+    const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || 'service_qmx154g';
+    const templateId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || 'template_cwfu311';
+    const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || 'QsP2rXffpnvdFauR5';
 
     // Fallback to mailto if EmailJS is not configured yet
     if (!serviceId || serviceId.includes('XXXXXXX') || !templateId || !publicKey) {
@@ -52,11 +52,12 @@ export default function Contact() {
           message: formData.message,
           reply_to: formData.email,
         },
-        publicKey
+        { publicKey }
       );
       setStatus('success');
       setFormData({ name: '', email: '', opportunityType: '', message: '' });
-    } catch {
+    } catch (err) {
+      console.error('EmailJS error:', err);
       setStatus('error');
     }
   };
@@ -71,7 +72,7 @@ export default function Contact() {
     <section id="contact" className="py-28 px-6 relative bg-white/[0.01]">
       <div className="max-w-4xl mx-auto">
         <SectionHeader
-          number="06"
+          number="05"
           label={{ en: 'CONNECT', fr: 'CONTACT' }}
           title={{
             en: 'Ready to Fortify Your Team',
@@ -218,7 +219,7 @@ export default function Contact() {
                       className="w-full px-4 py-3 rounded-xl bg-[#0c0c1c] border border-white/[0.08] text-white text-sm focus:outline-none focus:border-violet-500 transition-all disabled:opacity-50"
                     >
                       <option value="">{t({ en: 'Select an opportunity...', fr: 'S\u00e9lectionnez une option...' })}</option>
-                      <option value="Internship / Alternance">{t({ en: 'Cybersecurity Internship / Apprenticeship', fr: 'Stage / Alternance Cyburs\u00e9curit\u00e9' })}</option>
+                      <option value="Internship / Alternance">{t({ en: 'Cybersecurity Internship / Apprenticeship', fr: 'Stage / Alternance Cybers\u00e9curit\u00e9' })}</option>
                       <option value="SOC / SecOps Role">{t({ en: 'SOC / SecOps Position', fr: 'Poste SOC / SecOps' })}</option>
                       <option value="Systems & Network Admin">{t({ en: 'Systems & Network Admin Position', fr: 'Poste Administrateur Syst\u00e8mes & R\u00e9seaux' })}</option>
                       <option value="Technical Collaboration">{t({ en: 'Technical Collaboration / Open Source', fr: 'Collaboration Technique / Open Source' })}</option>

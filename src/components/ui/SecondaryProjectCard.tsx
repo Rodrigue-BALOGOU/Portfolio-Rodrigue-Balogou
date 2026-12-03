@@ -61,7 +61,7 @@ export default function SecondaryProjectCard({
       </div>
 
       {/* Actions */}
-      <div className="flex items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2">
         {project.images && project.images.length > 0 && onViewScreenshots && (
           <button
             onClick={() => onViewScreenshots(project.images)}

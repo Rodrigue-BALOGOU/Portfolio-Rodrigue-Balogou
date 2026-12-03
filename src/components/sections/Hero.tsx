@@ -129,13 +129,6 @@ export default function Hero() {
           </a>
 
           <a
-            href="#lab-architecture"
-            className="px-5 py-3 rounded-xl border border-cyan-400/30 bg-cyan-400/5 text-cyan-300 font-semibold text-xs tracking-wider uppercase hover:bg-cyan-400/10 hover:border-cyan-400 transition-all flex items-center gap-2"
-          >
-            <span>{t({ en: 'Interactive Lab', fr: 'Topologie du Lab' })}</span>
-          </a>
-
-          <a
             href="/CV_Rodrigue_BALOGOU.pdf"
             download
             className="px-5 py-3 rounded-xl border border-white/10 bg-white/[0.02] text-white/80 hover:text-white hover:border-white/20 text-xs font-mono transition-all flex items-center gap-2"

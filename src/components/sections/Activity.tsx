@@ -65,7 +65,7 @@ export default function Activity() {
     <section className="py-28 px-6 relative">
       <div className="max-w-7xl mx-auto">
         <SectionHeader
-          number="05"
+          number="04"
           label={{ en: 'TECHNICAL ACTIVITY', fr: 'ACTIVITÉ TECHNIQUE' }}
           title={{
             en: 'Continuous Field Sharing & Proof of Work',

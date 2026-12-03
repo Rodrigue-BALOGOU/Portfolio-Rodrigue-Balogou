@@ -40,7 +40,7 @@ export default function Timeline() {
     <section id="activite" className="py-28 px-6 relative bg-white/[0.01]">
       <div className="max-w-6xl mx-auto">
         <SectionHeader
-          number="04"
+          number="03"
           label={{ en: 'PATHWAY & CERTIFICATIONS', fr: 'PARCOURS & CERTIFICATIONS' }}
           title={{
             en: 'Experience, Education & Credentials',
@@ -146,14 +146,14 @@ export default function Timeline() {
         </div>
 
         {/* Block C: High-Impact Proof Metrics Row */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
           {metrics.map((m, idx) => (
             <ScrollReveal key={idx} delay={idx * 0.1}>
-              <div className="p-6 rounded-2xl border border-white/[0.08] bg-white/[0.02] text-center hover:border-violet-500/40 hover:-translate-y-1 transition-all">
+              <div className="p-4 sm:p-6 rounded-2xl border border-white/[0.08] bg-white/[0.02] text-center hover:border-violet-500/40 hover:-translate-y-1 transition-all">
                 <p className="text-3xl sm:text-4xl font-extrabold font-mono text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-cyan-400 mb-2">
                   {m.value}
                 </p>
-                <p className="text-xs font-mono text-white/50 uppercase tracking-wider">
+                <p className="text-[11px] sm:text-xs font-mono text-white/50 uppercase tracking-wider break-words">
                   {t(m.label)}
                 </p>
               </div>

@@ -98,7 +98,6 @@ export default function Footer() {
                 {t({ en: 'Resources', fr: 'Ressources' })}
               </p>
               <ul className="space-y-2.5">
-                <li><a href="#lab-architecture" className="hover:text-white transition-colors">{t({ en: 'Lab Architecture', fr: 'Architecture Lab' })}</a></li>
                 <li><a href="#activite" className="hover:text-white transition-colors">{t({ en: 'Timeline & Proof', fr: 'Parcours & Preuves' })}</a></li>
                 <li><a href="/CV_Rodrigue_BALOGOU.pdf" download className="hover:text-cyan-400 transition-colors flex items-center gap-1.5 font-mono text-xs text-cyan-400/90">
                   <span>CV PDF</span>

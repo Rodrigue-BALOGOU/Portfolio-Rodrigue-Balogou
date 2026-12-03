@@ -18,9 +18,9 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Rodrigue Balogou | Systems & Cybersecurity Administrator Portfolio',
+  title: 'Rodrigue Balogou | Systems & Security Admin · SOC / SecOps',
   description:
-    'Portfolio of Rodrigue Balogou — Systems & Security Administrator in training. Hardened Active Directory, pfSense multi-zone segmentation, WEF telemetry, Suricata IDS/IPS, Zabbix monitoring. Ready for SOC / SecOps roles.',
+    'Portfolio de Rodrigue Balogou — Admin Systèmes & Sécurité : Active Directory, pfSense, Suricata, Zabbix. Projets documentés, stages terrain et CV.',
   keywords: [
     'Rodrigue Balogou',
     'Cybersecurity',
@@ -45,24 +45,24 @@ export const metadata: Metadata = {
     locale: 'en_US',
     alternateLocale: ['fr_FR'],
     url: 'https://portfolio-rodrigue-balogou.vercel.app',
-    title: 'Rodrigue Balogou | Systems & Cybersecurity Administrator Portfolio',
+    title: 'Rodrigue Balogou | Systems & Security Admin · SOC / SecOps',
     description:
-      'Enterprise Home Lab, hospital IT support experience, hardened Active Directory & pfSense architecture. Ready to join a SecOps or SOC team.',
+      'Portfolio de Rodrigue Balogou — Admin Systèmes & Sécurité : Active Directory, pfSense, Suricata, Zabbix. Projets documentés, stages terrain et CV.',
     siteName: 'Rodrigue Balogou Portfolio',
     images: [
       {
         url: '/images/profil.png',
         width: 800,
         height: 800,
-        alt: 'Rodrigue Balogou — Systems & Cybersecurity Administrator',
+        alt: 'Rodrigue Balogou — Systems & Security Admin · SOC / SecOps',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Rodrigue Balogou | Systems & Cybersecurity Administrator',
+    title: 'Rodrigue Balogou | Systems & Security Admin · SOC / SecOps',
     description:
-      'Enterprise Home Lab, hardened Active Directory & pfSense architecture. Ready for SOC / SecOps roles.',
+      'Portfolio de Rodrigue Balogou — Admin Systèmes & Sécurité : Active Directory, pfSense, Suricata, Zabbix. Projets documentés, stages terrain et CV.',
     images: ['/images/profil.png'],
   },
   robots: {

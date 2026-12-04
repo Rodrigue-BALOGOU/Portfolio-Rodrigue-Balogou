@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { useI18n } from '@/lib/i18n';
+import CvDocument from '@/components/ui/CvDocument';
 
 interface CvModalProps {
   isOpen: boolean;
@@ -9,6 +11,7 @@ interface CvModalProps {
 }
 
 export default function CvModal({ isOpen, onClose }: CvModalProps) {
+  const { locale } = useI18n();
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -57,27 +60,29 @@ export default function CvModal({ isOpen, onClose }: CvModalProps) {
 
           {/* Modal */}
           <motion.div
-            className="relative z-10 w-full max-w-4xl mx-4 flex flex-col bg-[#0f0f15] border border-white/[0.06] rounded-2xl overflow-hidden"
+            className="relative z-10 w-full max-w-4xl max-h-[92vh] mx-3 sm:mx-4 flex flex-col bg-[#0f0f15] border border-white/[0.06] rounded-2xl overflow-hidden"
             initial={{ scale: 0.95, opacity: 0, y: 20 }}
             animate={{ scale: 1, opacity: 1, y: 0 }}
             exit={{ scale: 0.95, opacity: 0, y: 20 }}
             transition={{ duration: 0.3, ease: [0.25, 0.46, 0.45, 0.94] }}
           >
             {/* Header */}
-            <div className="flex items-center justify-between px-6 py-4 border-b border-white/[0.06]">
-              <h3 className="text-sm font-mono text-white/70 uppercase tracking-wider">
-                Curriculum Vitae
+            <div className="flex items-center justify-between gap-2 px-4 sm:px-6 py-3 sm:py-4 border-b border-white/[0.06] shrink-0">
+              <h3 className="text-xs sm:text-sm font-mono text-white/70 uppercase tracking-wider truncate">
+                <span className="sm:hidden">CV</span>
+                <span className="hidden sm:inline">Curriculum Vitae</span>
               </h3>
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-2 sm:gap-3 shrink-0">
                 {/* View Interactive HTML CV */}
                 <a
                   href="/cv"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-mono uppercase tracking-wider text-cyan-300 bg-cyan-500/10 border border-cyan-500/20 rounded-lg hover:bg-cyan-500/20 hover:border-cyan-500/40 transition-all"
+                  className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 text-xs font-mono uppercase tracking-wider text-cyan-300 bg-cyan-500/10 border border-cyan-500/20 rounded-lg hover:bg-cyan-500/20 hover:border-cyan-500/40 transition-all"
                 >
                   <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                   </svg>
-                  <span>Version Web & Print</span>
+                  <span className="sm:hidden">Web</span>
+                  <span className="hidden sm:inline">Version Web & Print</span>
                 </a>
 
                 {/* Download button */}
@@ -109,39 +114,11 @@ export default function CvModal({ isOpen, onClose }: CvModalProps) {
             </div>
 
             {/* Body */}
-            <div className="flex-1 min-h-0">
+            <div className="flex-1 min-h-0 overflow-y-auto">
               {isMobile ? (
-                /* Mobile: download prompt */
-                <div className="flex flex-col items-center justify-center gap-6 py-16 px-6 text-center">
-                  <div className="w-16 h-16 flex items-center justify-center rounded-2xl bg-violet-500/10 border border-violet-500/20">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-violet-400">
-                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                      <polyline points="14 2 14 8 20 8" />
-                      <line x1="16" y1="13" x2="8" y2="13" />
-                      <line x1="16" y1="17" x2="8" y2="17" />
-                      <polyline points="10 9 9 9 8 9" />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-white/70 mb-2">
-                      PDF preview is not available on mobile devices.
-                    </p>
-                    <p className="text-sm text-white/40">
-                      Please download the CV to view it.
-                    </p>
-                  </div>
-                  <a
-                    href={pdfUrl}
-                    download
-                    className="inline-flex items-center gap-2 px-6 py-3 text-sm font-mono uppercase tracking-wider text-white bg-violet-500/20 border border-violet-500/30 rounded-xl transition-all duration-300 hover:bg-violet-500/30"
-                  >
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                      <polyline points="7 10 12 15 17 10" />
-                      <line x1="12" y1="15" x2="12" y2="3" />
-                    </svg>
-                    Download CV
-                  </a>
+                /* Mobile: render responsive HTML CV directly */
+                <div className="p-2.5 sm:p-4">
+                  <CvDocument lang={locale} />
                 </div>
               ) : (
                 /* Desktop: PDF iframe */

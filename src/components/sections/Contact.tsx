@@ -186,7 +186,7 @@ export default function Contact() {
                         required
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        placeholder="Jane Doe"
+                        placeholder={t({ en: 'Full name', fr: 'Nom et pr\u00e9nom' })}
                         disabled={status === 'sending'}
                         className="w-full px-4 py-3 rounded-xl bg-white/[0.03] border border-white/[0.08] text-white text-sm focus:outline-none focus:border-violet-500 focus:ring-1 focus:ring-violet-500 transition-all placeholder:text-white/20 disabled:opacity-50"
                       />
@@ -201,7 +201,7 @@ export default function Contact() {
                         required
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        placeholder="jane@company.com"
+                        placeholder={t({ en: 'name@company.com', fr: 'nom@entreprise.com' })}
                         disabled={status === 'sending'}
                         className="w-full px-4 py-3 rounded-xl bg-white/[0.03] border border-white/[0.08] text-white text-sm focus:outline-none focus:border-violet-500 focus:ring-1 focus:ring-violet-500 transition-all placeholder:text-white/20 disabled:opacity-50"
                       />
